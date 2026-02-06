@@ -67,6 +67,8 @@ This project mirrors real IT help desk workflows and directly connects to my exp
 
 ### Site Homepage
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5d4341d-73e8-4c9d-9c76-c4703e36ab39" />
+
 
 ### Equipment Checkout List
 

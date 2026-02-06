@@ -62,6 +62,8 @@ This project mirrors real IT help desk workflows and directly connects to my exp
 - Document library organization reflects best practices for IT knowledge management
 
 ##  Screenshots
+<img width="1920" height="1080" alt="02_document_library" src="https://github.com/user-attachments/assets/8f4739c3-b38b-4054-82c8-fc3455fdd574" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25acbf3d-5818-4723-8e02-48acd425c526" />
 
 
 

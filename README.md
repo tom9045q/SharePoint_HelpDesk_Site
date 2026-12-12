@@ -15,7 +15,7 @@ Built a fully functional SharePoint team site to centralize IT support resources
 - Permission management and access control
 - Information architecture and site navigation
 
-##  Features Built
+## Features Built
 
 ### 1. Document Library - Troubleshooting Guides
 - Centralized repository for IT support documentation
@@ -54,14 +54,11 @@ Custom Views:
 - Set up role-based access (Owners, Members, Visitors)
 - Implemented least-privilege access model
 
-## Real-World Application
+## Why I Built This
 
-This project mirrors real IT help desk workflows and directly connects to my experience:
-- Equipment tracking system similar to hospital asset management at Nuvance Health
-- Incident management structure aligns with my Python automation tool (AutoPort) that reduced incident reporting time by 89%
-- Document library organization reflects best practices for IT knowledge management
+Help desk work runs on three things: knowing where the fix is documented, knowing who has what equipment, and tracking every ticket until it's closed. I wanted to build all three myself in SharePoint so I understand how the pieces fit, including who should be allowed to see and change each one.
 
-##  Screenshots
+## Screenshots
 <img width="1920" height="1080" alt="02_document_library" src="https://github.com/user-attachments/assets/8f4739c3-b38b-4054-82c8-fc3455fdd574" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25acbf3d-5818-4723-8e02-48acd425c526" />
 
@@ -72,25 +69,9 @@ This project mirrors real IT help desk workflows and directly connects to my exp
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5d4341d-73e8-4c9d-9c76-c4703e36ab39" />
 
 
-### Equipment Checkout List
-
-
-### Incident Tracker with Custom Views
-
-
-### Permission Management
-
-
-## Related Projects
-
-- [AutoPort](https://github.com/tom9045q/AutoPort) - Python automation tool for incident reporting
-
 ## Learning Resources
 
 Built using Microsoft Learn modules:
 - Introduction to SharePoint Online
 - Managing SharePoint Lists and Libraries
 - SharePoint Permissions Management
-
-
-
